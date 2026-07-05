@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CodeCraft | Modern Landing Page</title>
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Scroll Progress -->
+    <div id="progress-bar"></div>
+
+    <!-- Back To Top -->
+    <button id="topBtn">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Background Blobs -->
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <nav id="navbar">
+        <div class="logo">
+          <i class="fa-solid fa-code"></i>
+          CodeCraft
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+
+          <li><a href="#about">About</a></li>
+
+          <li><a href="#services">Services</a></li>
+
+          <li><a href="#projects">Projects</a></li>
+
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <button id="theme-btn">
+            <i class="fas fa-moon"></i>
+          </button>
+
+          <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+      <div class="hero-left" data-aos="fade-right">
+        <span class="badge"> 🚀 Welcome to CodeCraft </span>
+
+        <h1>
+          Build Modern
+
+          <span id="typing"></span>
+        </h1>
+
+        <p>
+          We design modern, responsive and interactive websites with beautiful
+          animations and premium user experience.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#services" class="btn">
+            Explore Services
+
+            <i class="fas fa-arrow-right"></i>
+          </a>
+
+          <a href="#contact" class="btn-outline"> Contact Us </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <h3>500+</h3>
+
+            <span>Projects</span>
+          </div>
+
+          <div>
+            <h3>1200+</h3>
+
+            <span>Clients</span>
+          </div>
+
+          <div>
+            <h3>99%</h3>
+
+            <span>Success</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left">
+        <img
+          src="https://images.unsplash.com/photo-1779896412277-c4fd15c7a89c?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxzZWFyY2h8NjN8fGNvbXB1dGVyfGVufDB8fDB8fHww"
+          alt="Hero Image"
+        />
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about">
+      <div class="section-title">
+        <span>ABOUT US</span>
+
+        <h2>Creating Digital Experiences</h2>
+      </div>
+
+      <div class="about-container">
+        <div class="about-image" data-aos="fade-right">
+          <img
+            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+          />
+        </div>
+
+        <div class="about-content" data-aos="fade-left">
+          <h3>We Build Websites That Grow Businesses</h3>
+
+          <p>
+            Our team creates modern websites that are fast, responsive and
+            user-friendly. Every design is focused on performance, accessibility
+            and beautiful UI.
+          </p>
+
+          <ul>
+            <li>
+              <i class="fas fa-check-circle"></i>
+
+              Fully Responsive
+            </li>
+
+            <li>
+              <i class="fas fa-check-circle"></i>
+
+              Modern UI Design
+            </li>
+
+            <li>
+              <i class="fas fa-check-circle"></i>
+
+              Optimized Performance
+            </li>
+
+            <li>
+              <i class="fas fa-check-circle"></i>
+
+              Clean Code
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section id="services">
+      <div class="section-title">
+        <span>OUR SERVICES</span>
+
+        <h2>What We Offer</h2>
+      </div>
+
+      <div class="services-container">
+        <div class="service-card" data-aos="zoom-in">
+          <div class="icon">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+
+          <h3>Web Development</h3>
+
+          <p>
+            High-quality responsive websites built using HTML, CSS, JavaScript
+            and modern frameworks.
+          </p>
+        </div>
+
+        <div class="service-card" data-aos="zoom-in" data-aos-delay="150">
+          <div class="icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+
+          <h3>Responsive Design</h3>
+
+          <p>
+            Pixel-perfect layouts that work beautifully on desktops, tablets and
+            mobile devices.
+          </p>
+        </div>
+
+        <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="icon">
+            <i class="fas fa-rocket"></i>
+          </div>
+
+          <h3>Fast Performance</h3>
+
+          <p>
+            Optimized websites with fast loading speeds and excellent user
+            experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section id="features">
+      <div class="section-title">
+        <span>WHY CHOOSE US</span>
+
+        <h2>Everything You Need</h2>
+      </div>
+
+      <div class="features-container">
+        <div class="feature-box">
+          <i class="fas fa-shield-alt"></i>
+
+          <h3>Secure</h3>
+
+          <p>
+            Modern security standards to protect your website and user data.
+          </p>
+        </div>
+
+        <div class="feature-box">
+          <i class="fas fa-bolt"></i>
+
+          <h3>Lightning Fast</h3>
+
+          <p>Optimized code with smooth performance and quick loading times.</p>
+        </div>
+
+        <div class="feature-box">
+          <i class="fas fa-palette"></i>
+
+          <h3>Modern Design</h3>
+
+          <p>Beautiful user interfaces with premium animations and effects.</p>
+        </div>
+
+        <div class="feature-box">
+          <i class="fas fa-headset"></i>
+
+          <h3>24/7 Support</h3>
+
+          <p>Dedicated support whenever you need assistance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+
+    <section id="stats">
+      <div class="section-title">
+        <span>OUR ACHIEVEMENTS</span>
+
+        <h2>Numbers That Matter</h2>
+      </div>
+
+      <div class="stats-container">
+        <div class="stat-box">
+          <h2 class="counter" data-target="500">0</h2>
+
+          <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-box">
+          <h2 class="counter" data-target="1200">0</h2>
+
+          <p>Happy Clients</p>
+        </div>
+
+        <div class="stat-box">
+          <h2 class="counter" data-target="25">0</h2>
+
+          <p>Awards Won</p>
+        </div>
+
+        <div class="stat-box">
+          <h2 class="counter" data-target="99">0</h2>
+
+          <p>Success Rate</p>
+        </div>
+      </div>
+    </section>
+    <!-- ================= PROJECTS ================= -->
+
+    <section id="projects">
+      <div class="section-title">
+        <span>OUR PROJECTS</span>
+
+        <h2>Latest Work</h2>
+      </div>
+
+      <div class="projects-container">
+        <div class="project-card" data-aos="fade-up">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900"
+            alt="Project"
+          />
+
+          <div class="project-content">
+            <h3>Business Website</h3>
+
+            <p>Modern responsive website with premium UI.</p>
+
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+          <img
+            src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=900"
+            alt="Project"
+          />
+
+          <div class="project-content">
+            <h3>Portfolio Website</h3>
+
+            <p>Creative portfolio with animations and dark mode.</p>
+
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+            alt="Project"
+          />
+
+          <div class="project-content">
+            <h3>E-Commerce</h3>
+
+            <p>Fast online shopping experience with responsive UI.</p>
+
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+
+    <section id="testimonials">
+      <div class="section-title">
+        <span>TESTIMONIALS</span>
+
+        <h2>What Clients Say</h2>
+      </div>
+
+      <div class="testimonial-container">
+        <div class="testimonial-card">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" />
+
+          <h3>John Smith</h3>
+
+          <p>"Excellent service. Professional work and amazing design."</p>
+
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="" />
+
+          <h3>Emily Johnson</h3>
+
+          <p>"Beautiful website with smooth animations."</p>
+
+          <div class="stars">★★★★★</div>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="" />
+
+          <h3>David Brown</h3>
+
+          <p>"Highly recommended for modern web development."</p>
+
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+      <div class="section-title">
+        <span>CONTACT</span>
+
+        <h2>Let's Build Something Amazing</h2>
+      </div>
+
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+
+        <input type="email" placeholder="Your Email" required />
+
+        <textarea rows="6" placeholder="Your Message" required></textarea>
+
+        <button type="submit">
+          Send Message
+
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="footer-content">
+        <h2>
+          <i class="fas fa-code"></i>
+
+          CodeCraft
+        </h2>
+
+        <p>Designing beautiful and modern web experiences.</p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+          <a href="#"><i class="fab fa-instagram"></i></a>
+
+          <a href="#"><i class="fab fa-github"></i></a>
+
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+
+        <p class="copyright">© 2026 CodeCraft. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
